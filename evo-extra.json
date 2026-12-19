@@ -1,0 +1,9 @@
+{
+  "name": "TreeExtraButtons",
+  "type": "plugin",
+  "name_in_evo": "TreeExtraButtons",
+  "category": "Manager",
+  "description": "Restore Gallery, Files and Elements buttons in Evo 3.5.x Resource Tree",
+  "author": "Nicola1971",
+  "image": "assets/plugins/treeextrabuttons/thumb.webp"
+}
