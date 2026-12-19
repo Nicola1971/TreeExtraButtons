@@ -3,7 +3,7 @@
   "type": "plugin",
   "name_in_evo": "TreeExtraButtons",
   "category": "Manager",
-  "description": "Restore Gallery, Files and Elements buttons in Evo 3.5.x Resource Tree",
+  "description": "Back to the roots: the Images, Files and Elements buttons return to the Evolution CMS 3.5 tree, as a plugin.",
   "author": "Nicola1971",
   "image": "assets/plugins/treeextrabuttons/thumb.webp"
 }
