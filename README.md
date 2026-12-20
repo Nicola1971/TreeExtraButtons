@@ -2,6 +2,8 @@
 
 Reintroduces the three buttons that used to live in the resource tree toolbar:
 
+**more info and instructions:** https://www.tattoocms.it/extras/plugins/treeextrabuttons.html
+
 | Button | Icon (Tabler) | Opens | Permission |
 |---|---|---|---|
 | Manage Images | `camera` | File browser, `type=images` | `use_browser` + `assets_images` |
